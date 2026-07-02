@@ -1,0 +1,3 @@
+c085ac2a581d2f6e69175590cefc696f8aa7718610491fa3fcd6c4575b74bdac  artifacts/PoE Wiki Tray_1.0.0_aarch64.dmg
+4458e6144eb21cb28ce7cc73e1021f803a92543c47f4649f28f0ba75a46a8158  artifacts/PoE Wiki Tray_1.0.0_aarch64.app.zip
+985cbaed63e6414c0cf12008951c976e764c933eddee30c896a0108fd1ae2dda  artifacts/poe-wiki-tray-source-1.0.0.zip

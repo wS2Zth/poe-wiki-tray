@@ -1,0 +1,22 @@
+{
+  "name": "poe-wiki-tray",
+  "private": true,
+  "version": "1.0.0",
+  "description": "PoE Wiki'yi global kısayol ve system tray üzerinden açan Tauri 2 masaüstü uygulaması",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "tauri": "tauri"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "2.11.1"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "2.11.4",
+    "typescript": "6.0.3",
+    "vite": "8.1.3"
+  }
+}

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="stylesheet" href="/src/styles.css" />
+    <title>PoE Wiki Tray — Ayarlar</title>
+    <script type="module" src="/src/main.ts" defer></script>
+  </head>
+  <body>
+    <main class="shell">
+      <p class="eyebrow">PoE Wiki Tray</p>
+      <h1>Ayarlar</h1>
+      <p class="intro">
+        Global kısayolu ve WebView penceresinin davranışını yapılandırın. Değişiklikler
+        kaydedildiği anda uygulanır.
+      </p>
+
+      <form id="settings-form" class="panel">
+        <div class="field">
+          <label for="website-url">Web sitesi</label>
+          <input
+            id="website-url"
+            name="websiteUrl"
+            type="url"
+            inputmode="url"
+            autocomplete="off"
+            spellcheck="false"
+            required
+            placeholder="https://poe-wiki.gurer.me"
+          />
+          <p class="hint">Güvenlik nedeniyle yalnızca HTTPS adresleri kabul edilir.</p>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="window-width">Genişlik (px)</label>
+            <input id="window-width" type="number" min="320" max="7680" required />
+          </div>
+          <div class="field">
+            <label for="window-height">Yükseklik (px)</label>
+            <input id="window-height" type="number" min="240" max="4320" required />
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="toggle-shortcut">Göster / gizle kısayolu</label>
+          <input
+            id="toggle-shortcut"
+            type="text"
+            readonly
+            required
+            aria-describedby="shortcut-hint"
+          />
+          <p id="shortcut-hint" class="hint">
+            Alana tıklayın ve istediğiniz tuş kombinasyonuna basın.
+          </p>
+        </div>
+
+        <div class="switch-row">
+          <div class="switch-copy">
+            <span class="field-label">Her zaman üstte</span>
+            <span class="hint">Web sitesi penceresini diğer pencerelerin üzerinde tutar.</span>
+          </div>
+          <label class="switch" aria-label="Her zaman üstte">
+            <input id="always-on-top" type="checkbox" />
+            <span class="slider"></span>
+          </label>
+        </div>
+
+        <div class="actions">
+          <button id="open-button" type="button">Pencereyi Aç</button>
+          <button id="save-button" class="primary" type="submit">Kaydet</button>
+        </div>
+        <output id="status" aria-live="polite">Hazır.</output>
+      </form>
+
+      <p class="security-note">
+        Uzak web sitesi ayrı bir yetkisiz WebView içinde çalışır; Tauri IPC, dosya sistemi,
+        shell ve sistem eklentilerine erişemez.
+      </p>
+    </main>
+  </body>
+</html>

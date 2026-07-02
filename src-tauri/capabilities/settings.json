@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "settings-capability",
+  "description": "Yalnızca uygulamayla paketlenen yerel ayarlar penceresinin temel Tauri erişimi.",
+  "windows": ["settings"],
+  "permissions": ["core:default"]
+}
